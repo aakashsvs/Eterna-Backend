@@ -1,0 +1,146 @@
+
+Form cover
+Form logo
+
+Backend 
+About Eterna
+Eterna is on a mission to build a best-in-class, low-latency trading interface for crypto markets, but with next-gen performance. Founded by alumni of MIT, Harvard, Yale and backed by investors like Naval Ravikant and Accomplice VC.  
+Our lean team is obsessed with speed, scalability, and reliability. If you dream of shipping critical infrastructure daily and want to learn firsthand how a deep-tech startup scales, this is your opportunity.
+Our product, HyperFlash is a high-speed trading infrastructure for digital assets. We combine liquid staking, MEV optimization, and a low-latency trading terminal, bringing the performance of traditional finance to crypto. HyperFlash helps traders earn more, move faster, and access on-chain markets with institutional-grade precision.
+Tell us a bit more about yourself
+Name:
+First Name
+*
+Last Name
+*
+University Email:
+*
+Email
+Personal Email:
+*
+Email
+Phone number:
+*
+Phone number
+How soon could you start working with us?
+*
+How soon could you start working with us?
+A
+
+Can start during Spring 2026 semester
+B
+
+Prefer to start full-time after graduation
+C
+
+Other
+University
+*
+University Graduation year
+*
+Degree Subject:
+*
+What is your degree subject or major?
+GPA / CGPA / CPI:
+*
+What is your GPA / CGPA / CPI (or percentage)?
+JEE Advanced Rank:
+*
+JEE Advanced Rank
+Github Link:
+*
+Link for Github
+LinkedIn
+*
+Link for LinkedIn
+Personal website/Portfolio Link:
+Link for personal website
+Please upload your Resume
+*
+No file chosen
+Click to choose a file or drag here
+Size limit: 10 MB
+Additional Achievements:
+*
+1. Could include Competitive Programming Links (e.g., Codeforces, LeetCode, Codechef)
+2. Other Competitions (e.g., International Math Olympiad, International Olympiad in Informatics, chess Elo, USAMO rank, Kaggle rank, underwater hockey ranking, LoL elo, profit from a business, trading P&L etc.)
+3. Any other achievements
+Additional Achievements
+Is there someone else you think might be a strong fit for this position? Feel free to recommend them.
+Have any referrals or additional candidates?
+Anything else you want to include:
+Anything else you want to include
+Backend Task:
+You have 48hrs to complete this task
+Order Execution Engine 
+https://docs.google.com/document/d/1hSyU0qff2r3GmQTy37Nr3Odhksy1JxGwlCGNlsKJVMo/edit?tab=t.0
+Deliverables
+1. GitHub repo with clean commits
+2. Basic documentation explaining design decisions
+3. 1-2 min public youtube video link that shows functionality 
+Please note all three deliverables are required, we’ll consider the application incomplete if any of the deliverables are missing.
+1. Github Repo link:
+*
+Public github repo link 
+Link for github repo
+2. Github readme file link:
+*
+Link to GitHub docs/readme with basic documentation explaining design decisions
+Link for docs/readme
+3. Youtube Link:
+*
+1-2 min public youtube video link that shows functionality
+Make sure that the video is public
+Link for Youtube
+Please note all three deliverables are required, we’ll consider the application incomplete if any of the deliverables are missing.
+Disclaimer: If we detect any form of cheating, collaboration, or sharing of code or solutions, the candidate will be immediately disqualified from the process.
+Did you provide link to all the deliverables?
+*
+Did you provide link to all the deliverables?
+A
+
+Yes
+B
+
+No
+C
+
+Other
+Did you complete the task within the deadline?
+*
+Did you complete the task within the deadline?
+A
+
+Yes
+B
+
+No
+C
+
+Other
+Anything else you want to include:
+Anything else you want to include
+Role Overview & Details
+Our Tech Stack:
+Next.js, TypeScript, PostgreSQL, REST API, Redis, Kafka, MongoDB, SQS, AWS (ECS, Lambda, RDS, ElastiCache, S3, CloudFront, CloudWatch), Docker, WebSockets, Node.js, Express, GitHub Actions, Jest
+What You’ll Be Doing:
+- Implementing low-latency indexers, and servers to store and index data with high uptime and availability.
+- Working closely with a small team of highly technical engineers.
+Apply if you are:
+- RESOURCEFUL (get-it-done-no-matter-what attitude)
+- Really good at writing performant, modular, safe and maintainable code.
+- Ready to ship 7 days a week
+- Ability to move fast and break things as well as learn new skills on the fly
+- Strong sense of ownership of your projects and your code
+- Familiarity with AI tools like Cursor, GPT, Claude, Gemini, and emerging platforms
+Backend Responsibilities:
+- Architect and optimize database schemas and storage formats
+- Ingest and process massive real-time data streams at scale
+- Implement Redis caching for low-latency live data delivery
+- Design and develop robust REST/GraphQL APIs
+- Provision and maintain AWS infrastructure and CI/CD pipelines
+- Build and manage Kafka-based queues and WebSocket services
+- Optimize data aggregation and performance-critical paths
+- Integrate third-party tools (wallet/KMS solutions)
+- Develop notification and sniping services for real-time alerts
+

@@ -1,0 +1,66 @@
+Server running at http://localhost:3001
+WebSocket endpoint: ws://localhost:3001/api/orders/:id/ws
+[02:00:54.414] [32mINFO[39m (34664): [36mServer listening at http://127.0.0.1:3001[39m
+[02:00:54.414] [32mINFO[39m (34664): [36mServer listening at http://10.30.3.251:3001[39m
+[02:00:54.414] [32mINFO[39m (34664): [36mServer listening at http://172.30.128.1:3001[39m
+[02:01:08.891] [32mINFO[39m (34664): [36mincoming request[39m
+    [35mreqId[39m: "req-1"
+    [35mreq[39m: {
+      "method": "POST",
+      "url": "/api/orders/execute",
+      "host": "localhost:3001",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 57918
+    }
+[02:01:08.982] [32mINFO[39m (34664): [36mrequest completed[39m
+    [35mreqId[39m: "req-1"
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 90.40870000049472
+Processing order 57920391-deed-41cf-8217-b12e47c7aae9
+WebSocket connection attempt received for path: /api/orders/57920391-deed-41cf-8217-b12e47c7aae9/ws
+Connection object keys: [
+  '_events',         '_eventsCount',
+  '_maxListeners',   '_binaryType',
+  '_closeCode',      '_closeFrameReceived',
+  '_closeFrameSent', '_closeMessage',
+  '_closeTimer',     '_errorEmitted',
+  '_extensions',     '_paused',
+  '_protocol',       '_readyState',
+  '_receiver',       '_sender',
+  '_socket',         '_autoPong',
+  '_closeTimeout',   '_isServer'
+]
+Socket defined: false
+Client connected for order 57920391-deed-41cf-8217-b12e47c7aae9
+[02:01:09.000] [32mINFO[39m (34664): [36mincoming request[39m
+    [35mreqId[39m: "req-2"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/api/orders/57920391-deed-41cf-8217-b12e47c7aae9/ws",
+      "host": "localhost:3001",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 57921
+    }
+[02:01:09.003] [31mERROR[39m (34664): [36mCannot read properties of undefined (reading 'on')[39m
+    [35mreqId[39m: "req-2"
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'on')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'on')
+              at SocketService.handleConnection (C:\Users\hp\Desktop\eterna\backend\src\services\socketService.ts:28:12)
+              at Object.handleOrderWebSocket (C:\Users\hp\Desktop\eterna\backend\src\controllers\orderController.ts:28:17)
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:195:34
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:134:7
+              at WebSocketServer.completeUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:442:5)
+              at WebSocketServer.handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:350:10)
+              at handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:127:9)
+              at routeOptions.handler (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:191:9)
+              at preHandlerCallbackInner (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:157:24)
+              at preHandlerCallback (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:125:5)
+    }
+Selected DEX: raydium for order 57920391-deed-41cf-8217-b12e47c7aae9
+
+C:\Users\hp\Desktop\eterna\backend>

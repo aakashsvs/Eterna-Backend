@@ -1,0 +1,18 @@
+[01:45:23.578] [31mERROR[39m (30232): [36mlisten EADDRINUSE: address already in use 0.0.0.0:3000[39m
+    err: {
+      "type": "Error",
+      "message": "listen EADDRINUSE: address already in use 0.0.0.0:3000",
+      "stack":
+          Error: listen EADDRINUSE: address already in use 0.0.0.0:3000
+              at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+              at listenInCluster (node:net:1994:12)
+              at node:net:2203:7
+              at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+      "code": "EADDRINUSE",
+      "errno": -4091,
+      "syscall": "listen",
+      "address": "0.0.0.0",
+      "port": 3000
+    }
+
+C:\Users\hp\Desktop\eterna\backend>

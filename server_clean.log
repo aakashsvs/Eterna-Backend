@@ -1,0 +1,82 @@
+Server running at http://localhost:3000
+WebSocket endpoint: ws://localhost:3000/api/orders/:id/ws
+[01:57:27.680] [32mINFO[39m (24564): [36mServer listening at http://127.0.0.1:3000[39m
+[01:57:27.680] [32mINFO[39m (24564): [36mServer listening at http://10.30.3.251:3000[39m
+[01:57:27.680] [32mINFO[39m (24564): [36mServer listening at http://172.30.128.1:3000[39m
+[01:57:34.532] [32mINFO[39m (24564): [36mincoming request[39m
+    [35mreqId[39m: "req-1"
+    [35mreq[39m: {
+      "method": "POST",
+      "url": "/api/orders/execute",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 52792
+    }
+[01:57:34.657] [32mINFO[39m (24564): [36mrequest completed[39m
+    [35mreqId[39m: "req-1"
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 124.92889999970794
+Processing order db753d97-39ea-4d36-ba67-19ce3919ffaa
+WebSocket connection attempt received for path: /api/orders/db753d97-39ea-4d36-ba67-19ce3919ffaa/ws
+Client connected for order db753d97-39ea-4d36-ba67-19ce3919ffaa
+[01:57:34.670] [32mINFO[39m (24564): [36mincoming request[39m
+    [35mreqId[39m: "req-2"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/api/orders/db753d97-39ea-4d36-ba67-19ce3919ffaa/ws",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 52795
+    }
+[01:57:34.671] [31mERROR[39m (24564): [36mCannot read properties of undefined (reading 'on')[39m
+    [35mreqId[39m: "req-2"
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'on')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'on')
+              at SocketService.handleConnection (C:\Users\hp\Desktop\eterna\backend\src\services\socketService.ts:28:12)
+              at Object.handleOrderWebSocket (C:\Users\hp\Desktop\eterna\backend\src\controllers\orderController.ts:26:17)
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:195:34
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:134:7
+              at WebSocketServer.completeUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:442:5)
+              at WebSocketServer.handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:350:10)
+              at handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:127:9)
+              at routeOptions.handler (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:191:9)
+              at preHandlerCallbackInner (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:157:24)
+              at preHandlerCallback (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:125:5)
+    }
+Selected DEX: meteora for order db753d97-39ea-4d36-ba67-19ce3919ffaa
+WebSocket connection attempt received for path: /api/orders/d8c55900-fa34-480b-926e-863d6c9e75e7/ws
+Client connected for order d8c55900-fa34-480b-926e-863d6c9e75e7
+[01:57:55.716] [32mINFO[39m (24564): [36mincoming request[39m
+    [35mreqId[39m: "req-3"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/api/orders/d8c55900-fa34-480b-926e-863d6c9e75e7/ws",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 63164
+    }
+[01:57:55.716] [31mERROR[39m (24564): [36mCannot read properties of undefined (reading 'on')[39m
+    [35mreqId[39m: "req-3"
+    err: {
+      "type": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'on')",
+      "stack":
+          TypeError: Cannot read properties of undefined (reading 'on')
+              at SocketService.handleConnection (C:\Users\hp\Desktop\eterna\backend\src\services\socketService.ts:28:12)
+              at Object.handleOrderWebSocket (C:\Users\hp\Desktop\eterna\backend\src\controllers\orderController.ts:26:17)
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:195:34
+              at C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:134:7
+              at WebSocketServer.completeUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:442:5)
+              at WebSocketServer.handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\ws\lib\websocket-server.js:350:10)
+              at handleUpgrade (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:127:9)
+              at routeOptions.handler (C:\Users\hp\Desktop\eterna\backend\node_modules\@fastify\websocket\index.js:191:9)
+              at preHandlerCallbackInner (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:157:24)
+              at preHandlerCallback (C:\Users\hp\Desktop\eterna\backend\node_modules\fastify\lib\handle-request.js:125:5)
+    }
+
+C:\Users\hp\Desktop\eterna\backend>

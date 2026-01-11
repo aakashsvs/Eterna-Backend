@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum OrderType {
+  MARKET
+  LIMIT
+  SNIPER
+}
+
+enum OrderSide {
+  BUY
+  SELL
+}
+
+enum OrderStatus {
+  PENDING
+  ROUTING
+  BUILDING
+  SUBMITTED
+  CONFIRMED
+  FAILED
+}
+
+model Order {
+  id          String      @id @default(uuid())
+  type        OrderType
+  side        OrderSide
+  tokenIn     String
+  tokenOut    String
+  amount      Float
+  status      OrderStatus @default(PENDING)
+  txHash      String?
+  price       Float?
+  error       String?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+}

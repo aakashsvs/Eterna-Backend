@@ -1,0 +1,125 @@
+Server running at http://localhost:3000
+WebSocket endpoint: ws://localhost:3000/api/orders/:id/ws
+[01:58:26.355] [32mINFO[39m (21956): [36mServer listening at http://127.0.0.1:3000[39m
+[01:58:26.355] [32mINFO[39m (21956): [36mServer listening at http://10.30.3.251:3000[39m
+[01:58:26.355] [32mINFO[39m (21956): [36mServer listening at http://172.30.128.1:3000[39m
+[01:58:30.819] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-1"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 54819
+    }
+[01:58:30.820] [32mINFO[39m (21956): [36mRoute GET:/ not found[39m
+    [35mreqId[39m: "req-1"
+[01:58:30.822] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-1"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 3.5025000013411045
+[01:58:30.848] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-2"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/favicon.ico",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 54819
+    }
+[01:58:30.848] [32mINFO[39m (21956): [36mRoute GET:/favicon.ico not found[39m
+    [35mreqId[39m: "req-2"
+[01:58:30.848] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-2"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.5425999984145164
+[01:58:37.285] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-3"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 54819
+    }
+[01:58:37.285] [32mINFO[39m (21956): [36mRoute GET:/ not found[39m
+    [35mreqId[39m: "req-3"
+[01:58:37.286] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-3"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.7298000007867813
+[01:59:19.837] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-4"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 54819
+    }
+[01:59:19.837] [32mINFO[39m (21956): [36mRoute GET:/ not found[39m
+    [35mreqId[39m: "req-4"
+[01:59:19.838] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-4"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.37939999997615814
+[01:59:25.301] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-5"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 54819
+    }
+[01:59:25.301] [32mINFO[39m (21956): [36mRoute GET:/ not found[39m
+    [35mreqId[39m: "req-5"
+[01:59:25.301] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-5"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.4618999995291233
+[02:14:36.474] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-6"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/_next/webpack-hmr",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 65192
+    }
+[02:14:36.474] [32mINFO[39m (21956): [36mRoute GET:/_next/webpack-hmr not found[39m
+    [35mreqId[39m: "req-6"
+[02:14:36.474] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-6"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.3489000014960766
+[02:14:38.475] [32mINFO[39m (21956): [36mincoming request[39m
+    [35mreqId[39m: "req-7"
+    [35mreq[39m: {
+      "method": "GET",
+      "url": "/_next/webpack-hmr",
+      "host": "localhost:3000",
+      "remoteAddress": "127.0.0.1",
+      "remotePort": 53881
+    }
+[02:14:38.475] [32mINFO[39m (21956): [36mRoute GET:/_next/webpack-hmr not found[39m
+    [35mreqId[39m: "req-7"
+[02:14:38.476] [32mINFO[39m (21956): [36mrequest completed[39m
+    [35mreqId[39m: "req-7"
+    [35mres[39m: {
+      "statusCode": 404
+    }
+    [35mresponseTime[39m: 0.3870999999344349
+^C^C
